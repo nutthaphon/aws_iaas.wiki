@@ -1,4 +1,3 @@
-### 1. Create those infrastructures to fulfill the requirements using Terraform
 
 > TOC
 > 1. Create Empty AWS ELK Worker nodes
